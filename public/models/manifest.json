@@ -1,0 +1,56 @@
+[
+  {
+    "name": "chest",
+    "file": "chest.glb",
+    "prompt": "a weathered wooden treasure chest, game asset",
+    "createdAt": "2026-07-02T21:00:32.784Z"
+  },
+  {
+    "name": "redirect-cube",
+    "file": "redirect-cube.glb",
+    "prompt": "laser redirect cube, cube-shaped puzzle device with a polished brushed metal reflective mirror face and glowing blue edge accents, clean sci-fi puzzle game asset, minimalist industrial design, matte white and grey panels, subtle glowing accent lighting",
+    "createdAt": "2026-07-03T07:27:15.208Z"
+  },
+  {
+    "name": "laser-emitter",
+    "file": "laser-emitter.glb",
+    "prompt": "wall-mounted laser emitter device, short brushed metal barrel with a recessed glowing red lens aperture, mounted on a small wall plate, no laser beam, clean sci-fi puzzle game asset, minimalist industrial design, matte white and grey panels, subtle glowing accent lighting",
+    "createdAt": "2026-07-03T07:33:14.997Z"
+  },
+  {
+    "name": "laser-receiver",
+    "file": "laser-receiver.glb",
+    "prompt": "wall-mounted laser receiver target plate, circular device with concentric rings and a central dark glass lens, thin subtle blue accent ring, mounted on a small square wall plate, no laser beam, clean sci-fi puzzle game asset, minimalist industrial design, matte white and grey panels, subtle glowing accent lighting",
+    "createdAt": "2026-07-03T07:37:43.463Z"
+  },
+  {
+    "name": "pressure-button",
+    "file": "pressure-button.glb",
+    "prompt": "large circular floor pressure button, low flat cylindrical base with a slightly raised round button surface, thin subtle blue accent ring around the rim, viewed from a three-quarter angle, clean sci-fi puzzle game asset, minimalist industrial design, matte white and grey panels, subtle glowing accent lighting",
+    "createdAt": "2026-07-03T07:42:55.707Z"
+  },
+  {
+    "name": "door-leaf",
+    "file": "door-leaf.glb",
+    "prompt": "sci-fi sliding door leaf, tall flat rectangular door slab panel standing upright, recessed panel lines, thin vertical glowing blue indicator strip, no door frame, no wall, clean sci-fi puzzle game asset, minimalist industrial design, matte white and grey panels, subtle glowing accent lighting",
+    "createdAt": "2026-07-03T07:47:17.745Z"
+  },
+  {
+    "name": "control-panel",
+    "file": "control-panel.glb",
+    "prompt": "wall-mounted control panel console, angled front face with a small dark screen, rows of indicator lights and a few chunky buttons, thin blue accent light strip, clean sci-fi puzzle game asset, minimalist industrial design, matte white and grey panels, subtle glowing accent lighting",
+    "createdAt": "2026-07-03T07:53:06.136Z"
+  },
+  {
+    "name": "wall-vent",
+    "file": "wall-vent.glb",
+    "prompt": "square wall ventilation grate, recessed industrial vent panel with horizontal louvered slats and corner screws, clean sci-fi puzzle game asset, minimalist industrial design, matte white and grey panels, subtle glowing accent lighting",
+    "createdAt": "2026-07-03T07:58:27.663Z"
+  },
+  {
+    "name": "storage-crate",
+    "file": "storage-crate.glb",
+    "prompt": "sci-fi storage crate, cube-shaped container with recessed panel sides, reinforced corner brackets, small blue status light, clean sci-fi puzzle game asset, minimalist industrial design, matte white and grey panels, subtle glowing accent lighting",
+    "createdAt": "2026-07-03T08:01:47.118Z"
+  }
+]
