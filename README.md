@@ -1,4 +1,4 @@
-# Laser Logic
+# Laser Lab
 
 A first-person laser puzzle game that runs in the browser, built with TypeScript, Three.js and Vite. You redirect laser beams with rotatable cubes, hit receivers, hold down pressure plates and open doors to get through each test chamber.
 
